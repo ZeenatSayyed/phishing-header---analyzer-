@@ -12,7 +12,7 @@ A simple web-based tool to detect phishing indicators from email headers.
 - Suspicious activity detection
 
 ## Live Demo
-https://Zeenat_Sayyed.github.io/phishing-header-analyzer/
+https://ZeenatSayyed.github.io/phishing-header-analyzer/
 
 ## Tech Stack
 - HTML
